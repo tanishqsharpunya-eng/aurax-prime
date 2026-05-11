@@ -1,0 +1,15 @@
+# En aurax_live.py, reemplazar TOOL_MAP:
+TOOL_MAP = {
+    "port_scan": tools.nmap_scan,
+    "reverse_shell": tools.generate_reverse_shell,
+    "sql_injection": tools.sqlmap_injection,
+    "directory_enum": tools.gobuster_enum,
+    "brute_force": tools.hydra_bruteforce,
+    "exploit_search": tools.searchsploit_query,
+    "hash_crack": tools.hashcat_crack,
+    "packet_capture": tools.tcpdump_capture,
+    "service_exploit": tools.msf_console_exec,
+    "osint_recon": tools.osint_gather,
+    "shell_listener": tools.start_listener_handler,
+    "code_exec": tools.local_exec
+}
